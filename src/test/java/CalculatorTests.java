@@ -38,6 +38,11 @@ public class CalculatorTests {
     }
 
     @Test
+    public void shouldThrowExceptionWhenDividingByZero() {
+        assertThrows(ArithmeticException.class, () -> calculator.divide(10, 0));
+    }
+
+    @Test
     public void shouldReturnPowerOfTwoNumbers() {
         double result = calculator.power(5, 3);
         assertEquals(125, result);

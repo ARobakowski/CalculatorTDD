@@ -13,6 +13,10 @@ public class Calculator {
     }
 
     public int divide (int a, int b) {
+        if (b == 0) {
+            System.out.println("Złapano wyjątek. Dzielenie przez zero nie jest możliwe!");
+            throw new ArithmeticException("Do not divide by zero...");
+        }
         return a / b;
     }
 
